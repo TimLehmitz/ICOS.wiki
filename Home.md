@@ -1,0 +1,3 @@
+# Welcome to the ICOS wiki!
+
+If you're lucky, you might find what you're looking for...
